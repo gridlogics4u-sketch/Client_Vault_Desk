@@ -1,14 +1,45 @@
 {
-    "plan1": {
-        "amount": "Rs 100",
-        "upiLink": "upi://pay?pa=anilkumarmaurya2407@Okicici&pn=GRID%20LOGICS%204U&am=100&cu=INR"
+  "upiId": "anilkumarmaurya2407@Okicici",
+  "payeeName": "GRID LOGICS 4U",
+  "plans": [
+    {
+      "id": "cvd_3m",
+      "title": "Quarterly Pro",
+      "duration": "3 Months",
+      "months": 3,
+      "tagline": "Full Master + LAN Vault access for 3 months.",
+      "price": 100,
+      "originalPrice": 0,
+      "discount": "",
+      "badge": "STARTER",
+      "popular": false,
+      "note": "Includes unlimited clients, Portal Auto-Login, LAN Chat & Task Bot."
     },
-    "plan2": {
-        "amount": "Rs 200",
-        "upiLink": "upi://pay?pa=anilkumarmaurya2407@Okicici&pn=GRID%20LOGICS%204U&am=200&cu=INR"
+    {
+      "id": "cvd_12m",
+      "title": "Annual Office Suite",
+      "duration": "12 Months",
+      "months": 12,
+      "tagline": "Best value for accounting offices, tax practitioners & teams.",
+      "price": 199,
+      "originalPrice": 400,
+      "discount": "SAVE 50%",
+      "badge": "MOST POPULAR",
+      "popular": true,
+      "note": "Covers Master PC + unlimited office LAN Client PCs + auto-updates."
     },
-    "plan3": {
-        "amount": "Rs 300",
-        "upiLink": "upi://pay?pa=anilkumarmaurya2407@Okicici&pn=GRID%20LOGICS%204U&am=300&cu=INR"
+    {
+      "id": "cvd_24m",
+      "title": "2-Year Super Saver",
+      "duration": "24 Months",
+      "months": 24,
+      "tagline": "Long-term office automation at the lowest effective cost.",
+      "price": 299,
+      "originalPrice": 1200,
+      "discount": "SAVE 58%",
+      "badge": "BEST VALUE",
+      "popular": false,
+      "note": "24 months of updates, LAN sync & unified GL4U Wallet support."
     }
+  ]
 }
